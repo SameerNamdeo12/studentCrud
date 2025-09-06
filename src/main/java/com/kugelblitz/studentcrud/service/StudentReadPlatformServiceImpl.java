@@ -24,7 +24,7 @@ public class StudentReadPlatformServiceImpl implements StudentReadPlatformServic
     @Override
     public Student findStudentById(Long id) {
         return studentRepository.findById(id)
-                .orElseThrow(() -> new IdNotFoundException("Student with this id is not found: " + id));
+                .orElseThrow(() -> new IdNotFoundException("Student id is not found: " + id));
     }
 
 }

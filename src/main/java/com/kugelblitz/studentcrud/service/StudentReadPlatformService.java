@@ -9,4 +9,5 @@ public interface StudentReadPlatformService {
 
     List<Student> getAllStudents();
     Student  findStudentById(Long id);
+
 }
